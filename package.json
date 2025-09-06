@@ -1,0 +1,35 @@
+{
+  "name": "stocksimulator",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbo",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "seed": "node scripts/seedStocks.mjs",
+    "avatars": "node scripts/seedAvatars.mjs",
+    "market": "node scripts/seedMarket.mjs"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.35.0",
+    "bcryptjs": "^3.0.2",
+    "d3": "^7.8.5",
+    "dotenv": "^16.4.5",
+    "geist": "^1.4.2",
+    "ioredis": "^5.6.1",
+    "moment-timezone": "^0.6.0",
+    "mongoose": "^8.2.0",
+    "next": "^14.2.30",
+    "next-auth": "^4.24.11",
+    "react": "^18",
+    "react-dom": "^18",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "autocannon": "^8.0.0",
+    "autoprefixer": "^10.0.1",
+    "postcss": "^8",
+    "tailwindcss": "^3.3.0"
+  }
+}
